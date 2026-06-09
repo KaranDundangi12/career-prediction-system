@@ -40,8 +40,8 @@ Comparison of models for accuracy and performance.
 6. Provide career predictions and course recommendations.
 
 ## 🖼️ Screenshots
-<img width="746" height="594" alt="Screenshot 2026-06-05 183235" src="https://github.com/user-attachments/assets/536b37f7-4abc-4bca-9ddd-0420adf2058a" />
-<img width="807" height="890" alt="Screenshot 2026-06-05 183125" src="https://github.com/user-attachments/assets/45e4b333-2268-41e6-b011-460155654a93" />
+<img width="724" height="550" alt="Screenshot 2026-06-06 073916" src="https://github.com/user-attachments/assets/709d1086-e614-4df8-a316-5e4ddb6b0316" />
+<img width="777" height="822" alt="Screenshot 2026-06-06 073902" src="https://github.com/user-attachments/assets/1e0cafbc-55d5-47e1-84e4-7166b5b0d6f8" />
 
 ## 📦 Requirements
 See requirements.txt for dependencies:
